@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+}
+
+.container {
+  width: 100%;
+  max-width: 700px;
+
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #666;
+}
+
+.form-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.form-section input {
+  flex: 1;
+
+  padding: 14px;
+
+  border: 2px solid #ddd;
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+.form-section input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.form-section button {
+  padding: 14px 20px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #667eea;
+  color: white;
+
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.form-section button:hover {
+  background: #5563d6;
+  transform: translateY(-2px);
+}
+
+.form-section button:active {
+  transform: scale(0.95);
+}
+
+.stats {
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #444;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.todo-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px;
+
+  background: #f8f9fa;
+
+  border-radius: 12px;
+
+  transition: 0.3s;
+}
+
+.todo-card:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.todo-text {
+  cursor: pointer;
+  font-size: 17px;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+.delete-btn {
+  border: none;
+
+  background: crimson;
+  color: white;
+
+  padding: 10px 15px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+  padding: 20px;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+
+  .form-section {
+    flex-direction: column;
+  }
+
+  .form-section button {
+    width: 100%;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .container {
+    padding: 15px;
+  }
+
+  header h1 {
+    font-size: 24px;
+  }
+
+  .todo-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .delete-btn {
+    width: 100%;
+  }
+}
